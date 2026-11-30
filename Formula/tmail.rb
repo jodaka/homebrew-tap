@@ -1,7 +1,7 @@
 class Tmail < Formula
   desc "Gmail-inspired, keyboard-first terminal email client backed by the Himalaya CLI"
   homepage "https://github.com/jodaka/tmail"
-  version "0.10.1"
+  version "1.1.0"
 
   livecheck do
     url :stable
@@ -12,23 +12,23 @@ class Tmail < Formula
   depends_on "himalaya"
 
   url "https://github.com/jodaka/tmail/releases/download/v#{version}/tmail-v#{version}-aarch64-apple-darwin.tar.gz"
-  sha256 "acfd589c2ec54a7c20c165425a2cce35acb4866f28256394d26454cee8b657b2"
+  sha256 "3896f8ce04f8767fc88306a5c250d3c62b18ca166959946af75b458784495468"
 
   on_macos do
     on_intel do
       url "https://github.com/jodaka/tmail/releases/download/v#{version}/tmail-v#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "f35c17245acc1b3bf888cf1839fcd71db3b30a2ad0cb272a636a55db2a73a8b8"
+      sha256 "ef52d473668780f680fd1c9a96a45fc294b6d7d1be775fe98a8ee47a3cfd53f5"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/jodaka/tmail/releases/download/v#{version}/tmail-v#{version}-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "71757a06cc937d5a1b33a6f26f9bbaca88ced7f0d54f4a767d920199712adfde"
+      sha256 "4925113a21cca52fb96f5c9889d8329570b191eaa4a84de51d9800ff090fb2f8"
     end
     on_arm do
       url "https://github.com/jodaka/tmail/releases/download/v#{version}/tmail-v#{version}-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "5d0453c75b6249e18de550508133873807bc3089707021ddbd2dfecc3f21bfd7"
+      sha256 "ada6f8f7cf19fe09774e1f61bc9e4389b71167ce9b99f1ad37fd95a779fe1c38"
     end
   end
 
